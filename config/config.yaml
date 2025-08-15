@@ -1,0 +1,29 @@
+# general
+seed: 42
+workers: 8
+
+# train options
+batch_size: 64
+image_size: 512
+start_epoch: 0
+epochs: 100
+dataset: "SVI"
+
+# model 
+resnet: "ResNet18"
+
+feature_dim: 128
+reload: False
+
+# loss options
+learning_rate: 0.0002
+weight_decay: 0.
+
+instance_temperature : 0.5
+cluster_temperature: 1.0
+
+exp_name: "exp1"
+model_path: "exp1"
+
+positive_sample_num: 1
+cluster_num: 5
